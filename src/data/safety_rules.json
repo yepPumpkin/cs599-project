@@ -1,0 +1,8 @@
+{
+  "max_waypoints": 8,
+  "max_total_distance": 1200,
+  "must_return_home": true,
+  "manual_approval_distance": 1000,
+  "min_obstacle_distance": 20,
+  "max_replan_count": 2
+}

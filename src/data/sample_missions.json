@@ -1,0 +1,5 @@
+[
+  {"name": "标准巡检任务", "input": "请从起点出发，巡检配电房、变压器和光伏板区域，避开建筑物，最后返回起点。", "expected_targets": ["power_room", "transformer", "solar_panel"], "must_return_home": true},
+  {"name": "全目标巡检任务", "input": "请巡检配电房、变压器、光伏板区域和停车场，路径尽量短，并返回起点。", "expected_targets": ["power_room", "transformer", "solar_panel", "parking_lot"], "must_return_home": true},
+  {"name": "无返航要求任务", "input": "请巡检配电房和变压器，路径尽量短。", "expected_targets": ["power_room", "transformer"], "must_return_home": false}
+]

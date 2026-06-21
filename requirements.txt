@@ -1,0 +1,6 @@
+streamlit>=1.32,<2
+matplotlib>=3.7,<4
+langgraph>=0.2,<2
+pytest>=8,<9
+openai>=1.68,<3
+python-dotenv>=1.0,<2

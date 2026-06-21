@@ -1,0 +1,12 @@
+{
+  "scene_name": "electric_patrol_demo",
+  "image": "docs/images/sample_scene.png",
+  "points": {
+    "start": {"label": "起点", "aliases": ["起点", "出发点", "home"], "coord": [50, 50], "type": "home"},
+    "power_room": {"label": "配电房", "aliases": ["配电房", "电房", "power room"], "coord": [180, 120], "type": "inspection_target"},
+    "transformer": {"label": "变压器", "aliases": ["变压器", "transformer"], "coord": [300, 210], "type": "inspection_target"},
+    "solar_panel": {"label": "光伏板区域", "aliases": ["光伏板", "光伏区域", "solar panel"], "coord": [460, 360], "type": "inspection_target"},
+    "parking_lot": {"label": "停车场", "aliases": ["停车场", "parking lot"], "coord": [600, 180], "type": "inspection_target"}
+  },
+  "obstacles": [{"id": "building_area", "label": "建筑物禁飞区", "polygon": [[240, 100], [360, 100], [360, 190], [240, 190]]}]
+}
