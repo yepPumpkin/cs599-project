@@ -18,10 +18,12 @@ SkyPatrol Agent 是面向电力巡检场景的视觉语言无人机航线规划�
 - 路线图、工具调用日志和 Markdown 报告生成
 
 ## 技术栈
-- AI IDE：Codex / Trae CN
+- AI IDE：Codex
 - LLM：可选，MVP 默认离线规则
-- Agent 框架：LangGraph（缺失时自动使用函数式执行器）
-- 前端：Streamlit；路径规划：TSP 最近邻种子 + 2-opt / A* 可见图；数据：JSON；测试：pytest
+- Agent 框架：LangGraph
+- 前端：Streamlit；
+- 路径规划：TSP 最近邻种子 + 2-opt / A* 可见图；
+- 数据：JSON；测试：pytest
 
 ## 系统架构
 Planner Agent 将任务转为结构化状态，Target Tool 查询场景点库，Route Tool 执行 2-opt TSP 与 A*，Safety Agent 读取规则知识库并条件重规划，Report Agent 汇总状态与日志。详见 `docs/architecture.md` 和 `docs/uav_vlpa_adaptation.md`。
